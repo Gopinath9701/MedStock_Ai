@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedStock AI | Supply overview</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#17233b;background:#fff;font-synthesis:none;text-rendering:optimizeLegibility;--blue:#1256c4;--blue-dark:#0c3f91;--blue-pale:#edf4ff;--ink:#17233b;--muted:#66748a;--line:#e1e7f0;--surface:#fff;--warning:#fff8e6;--warning-line:#f0d58b;--red:#b42318;--red-pale:#fff1f0;--green:#147d4b;--green-pale:#eaf7ef;--amber:#9a5c00;--amber-pale:#fff6e5}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:#fff;color:var(--ink);font-size:14px;line-height:1.5}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.app-shell{min-height:100vh;display:grid;grid-template-columns:252px minmax(0,1fr)}
+.sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:22px;padding:22px 16px;border-right:1px solid var(--line);background:#fff;overflow-y:auto}
+.brand{font-size:21px;font-weight:800;letter-spacing:-.04em;color:var(--blue)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.13em;margin-top:3px}
+.role-box{display:grid;gap:9px;padding:13px;border:1px solid var(--line);border-radius:12px;background:#fbfcfe}
+.field-label{display:block;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+select,input{width:100%;min-height:40px;padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:var(--ink)}
+select:focus,input:focus,button:focus-visible{outline:3px solid #a9c8ff;outline-offset:1px}
+.nav{display:grid;gap:5px}
+.nav button{display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:8px;padding:10px 11px;background:transparent;color:#45536a;text-align:left;font-weight:650}
+.nav button:hover{background:#f4f7fc}
+.nav button[aria-current=page]{background:var(--blue-pale);color:var(--blue)}
+.nav-dot{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:#f0f3f8;color:#52637c;font-size:11px}
+.nav [aria-current=page] .nav-dot{background:#dce9ff;color:var(--blue)}
+.sidebar-note{margin-top:auto;color:var(--muted);font-size:11px}
+.content{min-width:0;padding:24px clamp(16px,3vw,42px) 36px}
+.topbar{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+h1{margin:0;font-size:26px;letter-spacing:-.035em}
+.subtitle{margin:5px 0 0;color:var(--muted)}
+.asof{padding:7px 10px;border:1px solid var(--line);border-radius:8px;color:var(--muted);white-space:nowrap;font-size:12px}
+.top-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap}
+.global-search{display:flex;gap:5px;align-items:center;width:250px}
+.global-search input{min-width:0;min-height:36px}
+.notification-panel{position:absolute;z-index:5;right:0;top:calc(100% + 6px);width:min(390px,calc(100vw - 32px));padding:15px;box-shadow:0 12px 32px #162b4a24}
+.notification-list{display:grid;gap:9px}
+.notice-item{padding:10px;border:1px solid var(--line);border-radius:8px;background:#fbfcfe}
+.notice-item strong{display:block}
+.notice-item span{color:var(--muted);font-size:12px}
+.notification-count{display:inline-grid;place-items:center;min-width:19px;height:19px;margin-left:4px;padding:0 4px;border-radius:20px;background:#e8effb;color:var(--blue-dark);font-size:10px}
+.warning{margin-bottom:20px;padding:12px 14px;border:1px solid var(--warning-line);border-radius:9px;background:var(--warning);color:#674d0b}
+.warning strong{color:#513b00}
+.page-stack{display:grid;gap:18px}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(130px,1fr));gap:12px}
+.metric-card,.panel{min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 2px 8px #18345c08}
+.metric-card{padding:16px}
+.metric-label{color:var(--muted);font-size:12px;font-weight:650}
+.metric-value{margin-top:7px;font-size:25px;font-weight:780;letter-spacing:-.04em}
+.metric-foot{margin-top:4px;color:var(--muted);font-size:11px}
+.panel{padding:17px}
+.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:13px}
+h2{margin:0;font-size:16px;letter-spacing:-.015em}
+.panel-subtitle{margin:4px 0 0;color:var(--muted);font-size:12px}
+.two-col{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px}
+.risk-list{display:grid;gap:10px}
+.risk-item{display:grid;grid-template-columns:minmax(105px,155px) minmax(60px,1fr) 54px;gap:10px;align-items:center}
+.risk-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.bar-track{height:9px;border-radius:9px;background:#edf1f7;overflow:hidden}
+.bar-fill{height:100%;min-width:2px;border-radius:9px;background:var(--blue)}
+.risk-value{text-align:right;font-size:12px;font-weight:700}
+.table-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:7px 11px;border:1px solid #b9c9e2;border-radius:8px;background:#fff;color:var(--blue-dark);font-weight:650}
+.button:hover{background:var(--blue-pale);border-color:#8eafe0}
+.button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.button.primary:hover{background:var(--blue-dark)}
+.button.danger{color:var(--red);border-color:#e4b7b3}
+.button.small{min-height:31px;padding:5px 9px;font-size:12px}
+.table-scroll{width:100%;overflow:auto;border:1px solid var(--line);border-radius:9px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}
+thead{background:#f6f8fb;color:#506078}
+th,td{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+th{font-size:11px;font-weight:750}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fafcff}
+.sort-button{border:0;padding:0;background:transparent;color:inherit;font-weight:750;text-align:left}
+.status{display:inline-block;padding:3px 8px;border-radius:99px;font-size:11px;font-weight:700}
+.status.Shortage{background:var(--red-pale);color:var(--red)}
+.status.Excess{background:var(--amber-pale);color:var(--amber)}
+.status.OK{background:var(--green-pale);color:var(--green)}
+.empty{padding:22px;text-align:center;color:var(--muted)}
+.filter-row{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.filter-control{min-width:160px;flex:1}
+.filter-control.search{min-width:220px;flex:2}
+.chart-wrap{width:100%;overflow:hidden}
+.forecast-chart{display:block;width:100%;height:auto;min-height:180px}
+.axis{stroke:#dbe3ee;stroke-width:1}
+.actual-line{fill:none;stroke:var(--blue);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.forecast-line{fill:none;stroke:#e08a16;stroke-width:2.6;stroke-dasharray:6 5;stroke-linecap:round;stroke-linejoin:round}
+.chart-label{fill:#738096;font-size:11px}
+.legend{display:flex;gap:16px;align-items:center;color:var(--muted);font-size:12px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{width:13px;height:3px;background:var(--blue);display:inline-block}
+.legend i.future{background:#e08a16}
+.monthly-chart{display:block;width:100%;height:auto;min-height:190px}
+.transaction-pager{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;color:var(--muted);font-size:12px}
+.transaction-pager>div{display:flex;gap:8px}
+.print-summary{display:none}
+.transfer-list{display:grid;gap:12px}
+.transfer-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:15px;border:1px solid var(--line);border-radius:11px;background:#fff}
+.transfer-route{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700}
+.route-arrow{color:var(--blue);font-size:18px}
+.transfer-meta{margin-top:6px;color:var(--muted);font-size:12px}
+.transfer-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.decision{margin-top:8px;color:var(--blue-dark);font-size:12px;font-weight:700}
+.demo-label{display:inline-block;margin-left:6px;padding:2px 6px;border-radius:5px;background:#f0f3f8;color:#5a6678;font-size:10px;font-weight:700}
+.budget-total{font-weight:750;color:var(--blue-dark)}
+.page-note{color:var(--muted);font-size:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(3,minmax(130px,1fr))}}
+@media(max-width:760px){.app-shell{display:block}.sidebar{position:static;height:auto;overflow:visible;padding:13px 15px 10px;gap:12px;border-right:0;border-bottom:1px solid var(--line)}.brand small,.sidebar-note{display:none}.brand{font-size:19px}.role-box{grid-template-columns:1fr 1fr;gap:8px;padding:10px}.nav{display:flex;gap:5px;overflow-x:auto;padding-bottom:2px}.nav button{width:auto;flex:0 0 auto;padding:8px 9px;white-space:nowrap}.nav-dot{display:none}.content{padding:17px 14px 28px}.two-col{grid-template-columns:1fr}.topbar{align-items:flex-start;flex-wrap:wrap}h1{font-size:23px}.asof{font-size:11px}.top-actions{justify-content:flex-start}}
+@media(max-width:480px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric-card{padding:12px}.metric-value{font-size:21px}.topbar{display:block}.top-actions{margin-top:12px}.global-search{width:100%}.global-search input{flex:1}.asof{display:inline-block;margin-top:9px}.warning{font-size:12px}.panel{padding:13px}.risk-item{grid-template-columns:minmax(90px,125px) minmax(45px,1fr) 45px;gap:7px}.transfer-card{grid-template-columns:1fr}.transfer-actions{justify-content:flex-start}.filter-control,.filter-control.search{min-width:100%;flex:auto}}
+@media print{.sidebar,.top-actions,.page-note,.button,.filter-row,.transaction-pager{display:none!important}.app-shell{display:block}.content{padding:0}.warning{break-inside:avoid}.panel,.metric-card{box-shadow:none;break-inside:avoid}.table-scroll{overflow:visible}table{font-size:9pt}th,td{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">MedStock AI<small>OFFLINE SUPPLY DEMO</small></div>
+    <div class="role-box">
+      <label><span class="field-label">Role view</span>
+        <select id="roleSwitch" aria-label="Role view">
+          <option value="Hospital">Hospital</option>
+          <option value="District">District</option>
+          <option value="State" selected>State</option>
+        </select>
+      </label>
+      <label id="scopeField"><span class="field-label" id="scopeLabel">Scope</span>
+        <select id="scopeSelect" aria-label="View scope"></select>
+      </label>
+    </div>
+    <nav class="nav" aria-label="Dashboard pages" id="navigation"></nav>
+    <p class="sidebar-note">Inventory and recommendations are available for the two pilot districts. State risk uses recorded data.</p>
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <div><h1 id="pageTitle">Overview</h1><p class="subtitle" id="pageSubtitle">Medicine supply signals from the available pilot data.</p></div>
+      <div class="top-actions">
+        <form class="global-search" id="globalSearchForm">
+          <label class="sr-only" for="globalSearch">Search stock records</label>
+          <input id="globalSearch" type="search" placeholder="Search medicines or hospitals">
+          <button type="submit" class="button small">Search</button>
+        </form>
+        <button type="button" class="button small" id="notificationsButton" aria-expanded="false">Notifications <span class="notification-count" id="notificationCount">0</span></button>
+        <button type="button" class="button small" data-action="print-report">Print report</button>
+        <button type="button" class="button small primary" data-action="generate-report">Generate report</button>
+        <div class="asof">Data as of <strong id="asof"></strong></div>
+        <section class="panel notification-panel" id="notificationPanel" hidden></section>
+      </div>
+    </header>
+    <div class="warning" role="note"><strong>Demonstration data only.</strong> The data is synthetic; unit prices and expiry dates are assumed placeholders; stock records may be months old. No patient-footfall column is available. Verify records before acting.</div>
+    <main id="pageContent" class="page-stack" aria-live="polite"></main>
+    <p class="page-note">Recommendations and approval/rejection controls are for demonstration only. No inventory or purchase action is submitted.</p>
+  </div>
+</div>
+<script>
+const D=__DATA__;
+const $=id=>document.getElementById(id);
+const pages=[
+  {id:"overview",label:"Overview",icon:"01",subtitle:"Current shortages, transfer suggestions, and district risk."},
+  {id:"forecast",label:"Demand forecast",icon:"02",subtitle:"Recorded demand and the model's next 13 weekly estimates."},
+  {id:"shortage",label:"Shortage prediction",icon:"03",subtitle:"Current calculated shortages based on the latest available records."},
+  {id:"inventory",label:"Inventory",icon:"04",subtitle:"Latest available stock records with searchable status and dates."},
+  {id:"redistribution",label:"Redistribution",icon:"05",subtitle:"Review suggested transfers; actions below change this screen only."},
+  {id:"procurement",label:"Procurement & expiry",icon:"06",subtitle:"Purchase suggestions, assumed expiry risk, and district budgets."},
+  {id:"transactions",label:"Stock transactions",icon:"07",subtitle:"Recorded stock movements, demand, and stock-out history."},
+  {id:"audit",label:"Demo activity",icon:"08",subtitle:"Role changes and transfer decisions made in this browser session."}
+];
+const fmt=value=>Math.round(Number(value)||0).toLocaleString("en-IN");
+const fmt1=value=>(Number(value)||0).toLocaleString("en-IN",{minimumFractionDigits:1,maximumFractionDigits:1});
+const rupees=value=>"₹"+fmt(value);
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const distinct=(rows,key)=>[...new Set(rows.map(row=>row[key]))].sort((a,b)=>String(a).localeCompare(String(b)));
+const sum=(rows,key)=>rows.reduce((total,row)=>total+(Number(row[key])||0),0);
+const scopeRole=()=>$("roleSwitch").value;
+const scopeValue=()=>$("scopeSelect").value;
+let currentPage="overview";
+let inventorySearch="";
+let inventoryStatus="All";
+let inventorySort={key:"shortage",direction:"desc"};
+let transactionSearch="";
+let transactionPage=0;
+let auditEntries=[];
+let notificationsOpen=false;
+let lastRole="";
+let lastScope="";
+let csvCounter=0;
+const csvExports=new Map();
+const decisions={};
+
+function inScope(row){
+  if(scopeRole()==="Hospital")return row.facility_id===scopeValue();
+  if(scopeRole()==="District")return row.district===scopeValue();
+  return true;
+}
+function visibleStock(){return D.stock.filter(inScope)}
+function visibleMoves(){
+  return D.moves.filter(row=>scopeRole()==="Hospital"
+    ?row.source===scopeValue()||row.destination===scopeValue()
+    :scopeRole()==="District"?row.district===scopeValue()||row.from_district===scopeValue():true);
+}
+function visiblePurchases(){return D.buy.filter(inScope)}
+function visibleState(){
+  if(scopeRole()==="State")return D.state;
+  const district=scopeRole()==="District"?scopeValue():(D.stock.find(row=>row.facility_id===scopeValue())||{}).district;
+  return D.state.filter(row=>row.district===district);
+}
+function addCsv(rows,columns,filename){
+  const id="csv-"+(++csvCounter);
+  csvExports.set(id,{rows,columns,filename});
+  return `<button type="button" class="button small" data-download="${id}">Download CSV</button>`;
+}
+function renderTable(title,rows,columns,filename,sortable=false,exportRows=rows){
+  const download=addCsv(exportRows,columns,filename);
+  const header=columns.map(column=>{
+    const label=sortable
+      ?`<button type="button" class="sort-button" data-sort="${esc(column.key)}">${esc(column.label)}${inventorySort.key===column.key?(inventorySort.direction==="asc"?" ↑":" ↓"):""}</button>`
+      :esc(column.label);
+    return `<th scope="col">${label}</th>`;
+  }).join("");
+  const body=rows.length?`<div class="table-scroll"><table><thead><tr>${header}</tr></thead><tbody>${rows.map(row=>`<tr>${columns.map(column=>{
+    const value=column.format?column.format(row[column.key],row):row[column.key];
+    if(column.key==="status")return `<td><span class="status ${esc(row.status)}">${esc(value)}</span></td>`;
+    return `<td>${esc(value)}</td>`;
+  }).join("")}</tr>`).join("")}</tbody></table></div>`:`<div class="empty">No records match this selection.</div>`;
+  return `<section class="panel"><div class="panel-head"><div><h2>${esc(title)} <span class="page-note">(${fmt(rows.length)})</span></h2></div>${download}</div>${body}</section>`;
+}
+function metricCard(label,value,note){
+  return `<article class="metric-card"><div class="metric-label">${esc(label)}</div><div class="metric-value">${esc(value)}</div><div class="metric-foot">${esc(note)}</div></article>`;
+}
+function renderRiskChart(rows){
+  const max=Math.max(0,...rows.map(row=>Number(row.unmet_pct)||0));
+  if(!rows.length)return `<div class="empty">No district risk records match this role view.</div>`;
+  return `<div class="risk-list">${rows.map(row=>{
+    const value=Number(row.unmet_pct)||0;
+    const width=max?value/max*100:0;
+    return `<div class="risk-item"><span class="risk-name" title="${esc(row.district)}">${esc(row.district)}</span><div class="bar-track" role="img" aria-label="${esc(row.district)}: ${fmt1(value)} percent unmet"><div class="bar-fill" style="width:${width}%"></div></div><span class="risk-value">${fmt1(value)}%</span></div>`;
+  }).join("")}</div>`;
+}
+function renderMonthlyChart(){
+  const totals=new Map();
+  D.monthly.filter(inScope).forEach(row=>totals.set(row.month,(totals.get(row.month)||0)+(Number(row.consumption)||0)));
+  const rows=[...totals.entries()].map(([month,consumption])=>({month,consumption})).sort((a,b)=>a.month.localeCompare(b.month));
+  if(!rows.length)return `<div class="empty">No monthly consumption records match this role view.</div>`;
+  const width=800,height=235,padX=48,padY=28;
+  const max=Math.max(1,...rows.map(row=>row.consumption));
+  const x=index=>padX+index*(width-padX*2)/Math.max(rows.length-1,1);
+  const y=value=>height-padY-value*(height-padY*2)/max;
+  const points=rows.map((row,index)=>`${x(index)},${y(row.consumption)}`).join(" ");
+  return `<div class="chart-wrap"><svg class="monthly-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Recorded monthly medicine consumption">
+    <line class="axis" x1="${padX}" y1="${height-padY}" x2="${width-padX}" y2="${height-padY}"></line>
+    <line class="axis" x1="${padX}" y1="${padY}" x2="${padX}" y2="${height-padY}"></line>
+    <polyline class="actual-line" points="${points}"></polyline>
+    <text class="chart-label" x="${padX}" y="${height-5}">${esc(rows[0].month)}</text>
+    <text class="chart-label" text-anchor="end" x="${width-padX}" y="${height-5}">${esc(rows[rows.length-1].month)}</text>
+    <text class="chart-label" x="5" y="${padY+4}">${fmt(max)} units</text>
+  </svg></div><p class="panel-subtitle">Monthly totals calculated from recorded medicine consumption.</p>`;
+}
+function renderCategoryChart(){
+  const totals=new Map();
+  visibleStock().forEach(row=>totals.set(row.medicine_category,(totals.get(row.medicine_category)||0)+(Number(row.stock)||0)));
+  const rows=[...totals.entries()].map(([category,units])=>({category,units})).sort((a,b)=>b.units-a.units);
+  if(!rows.length)return `<div class="empty">No current stock categories match this role view.</div>`;
+  const max=Math.max(1,...rows.map(row=>row.units));
+  return `<div class="risk-list">${rows.map(row=>`<div class="risk-item"><span class="risk-name" title="${esc(row.category)}">${esc(row.category)}</span><div class="bar-track" role="img" aria-label="${esc(row.category)}: ${fmt(row.units)} units"><div class="bar-fill" style="width:${row.units/max*100}%"></div></div><span class="risk-value">${fmt(row.units)}</span></div>`).join("")}</div><p class="panel-subtitle">Current recorded stock by category; pilot facilities only.</p>`;
+}
+function renderOverview(){
+  const stock=visibleStock();
+  const moves=visibleMoves();
+  const shortages=stock.filter(row=>Number(row.shortage)>0);
+  const excess=stock.filter(row=>Number(row.excess)>0);
+  const urgent=[...shortages].sort((a,b)=>Number(b.shortage)-Number(a.shortage)||Number(b.age_days)-Number(a.age_days)).slice(0,5);
+  const stateRows=visibleState();
+  const columns=[
+    {key:"district",label:"District"},
+    {key:"facility_id",label:"Hospital"},
+    {key:"medicine_name",label:"Medicine"},
+    {key:"stock",label:"Stock units",format:fmt},
+    {key:"need",label:"Required units",format:fmt},
+    {key:"shortage",label:"Shortage units",format:fmt},
+    {key:"age_days",label:"Record age (days)",format:fmt}
+  ];
+  return `<section class="cards">
+    ${metricCard("Shortage lines",fmt(shortages.length),"Latest pilot stock records")}
+    ${metricCard("Excess lines",fmt(excess.length),"Latest pilot stock records")}
+    ${metricCard("Suggested transfers",fmt(moves.length),"Transfer suggestions in this view")}
+    ${metricCard("Units at expiry risk",fmt(sum(stock,"expiry_risk_units")),"Based on assumed expiry dates")}
+    ${metricCard("13-week budget",rupees(sum(stock,"quarter_budget")),"Based on assumed unit prices")}
+  </section>
+  <div class="two-col">
+    <section class="panel"><div class="panel-head"><div><h2>District risk</h2><p class="panel-subtitle">Recorded unmet demand as a share of demand, last 52 weeks.</p></div></div>${renderRiskChart(stateRows)}</section>
+    <section class="panel"><div class="panel-head"><div><h2>Forecast error</h2><p class="panel-subtitle">2026 holdout records; WAPE, lower is better.</p></div></div>
+      <div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        ${metricCard("Forecast model",fmt1(D.metrics.model_wape_pct)+"%","Weighted absolute percentage error")}
+        ${metricCard("Simple-average baseline",fmt1(D.metrics.baseline_wape_pct)+"%","Same holdout records")}
+      </div>
+      <p class="page-note">Model error is evaluated across the available dataset, not recalculated for this role filter.</p>
+    </section>
+  </div>
+  <div class="two-col">
+    <section class="panel"><div class="panel-head"><div><h2>Monthly consumption</h2><p class="panel-subtitle">Recorded consumption filtered by the current role view.</p></div></div>${renderMonthlyChart()}</section>
+    <section class="panel"><div class="panel-head"><div><h2>Stock by medicine category</h2><p class="panel-subtitle">Latest inventory records in the pilot dataset.</p></div></div>${renderCategoryChart()}</section>
+  </div>
+  ${renderTable("Five largest current shortage lines",urgent,columns,"urgent-shortages.csv")}`;
+}
+function selectMarkup(id,label,options,selected,disabled=false){
+  return `<label class="filter-control"><span class="field-label">${esc(label)}</span><select id="${id}" aria-label="${esc(label)}"${disabled?" disabled":""}>${options.map(option=>`<option value="${esc(option.value)}"${option.value===selected?" selected":""}>${esc(option.label)}</option>`).join("")}</select></label>`;
+}
+function choose(values,preferred){
+  return values.includes(preferred)?preferred:(values[0]??"");
+}
+function forecastChart(history,future,medicine){
+  if(!history.length&&!future.length)return `<div class="empty">No demand history or forecast is available for this selection.</div>`;
+  const values=history.map(row=>Number(row.medicine_demand)||0).concat(future.map(row=>Number(row.demand)||0));
+  const max=Math.max(1,...values);
+  const width=880,height=270,padX=48,padY=28;
+  const total=Math.max(values.length,2);
+  const x=index=>padX+index*(width-padX*2)/(total-1);
+  const y=value=>height-padY-(Number(value)||0)*(height-padY*2)/max;
+  const actual=history.map((row,index)=>`${x(index)},${y(row.medicine_demand)}`).join(" ");
+  const start=history.length?history.length-1:0;
+  const futurePoints=(history.length?[`${x(start)},${y(history[history.length-1].medicine_demand)}`]:[])
+    .concat(future.map((row,index)=>`${x(start+index+1)},${y(row.demand)}`)).join(" ");
+  const firstDate=history[0]?.date||future[0]?.date||"";
+  const lastDate=future[future.length-1]?.date||history[history.length-1]?.date||"";
+  return `<div class="chart-wrap"><svg class="forecast-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Recorded demand and 13-week forecast for ${esc(medicine)}">
+    <line class="axis" x1="${padX}" y1="${height-padY}" x2="${width-padX}" y2="${height-padY}"></line>
+    <line class="axis" x1="${padX}" y1="${padY}" x2="${padX}" y2="${height-padY}"></line>
+    <polyline class="actual-line" points="${actual}"></polyline>
+    <polyline class="forecast-line" points="${futurePoints}"></polyline>
+    <text class="chart-label" x="${padX}" y="${height-5}">${esc(firstDate)}</text>
+    <text class="chart-label" text-anchor="end" x="${width-padX}" y="${height-5}">${esc(lastDate)}</text>
+    <text class="chart-label" x="5" y="${padY+4}">${fmt(max)} units</text>
+  </svg></div><div class="legend"><span><i></i>Recorded demand</span><span><i class="future"></i>13-week forecast</span></div>`;
+}
+function renderForecast(){
+  const available=D.history.filter(inScope);
+  const districts=distinct(available,"district");
+  if(!districts.length)return `<section class="panel"><div class="empty">No forecast history is available in this role view.</div></section>`;
+  const savedDistrict=$("forecastDistrict")?.value;
+  const savedFacility=$("forecastHospital")?.value;
+  const savedMedicine=$("forecastMedicine")?.value;
+  const forcedDistrict=scopeRole()==="District"?scopeValue():scopeRole()==="Hospital"?(D.stock.find(row=>row.facility_id===scopeValue())||{}).district:"";
+  const district=choose(districts,forcedDistrict||savedDistrict);
+  const districtRows=available.filter(row=>row.district===district);
+  const facilities=distinct(districtRows,"facility_id");
+  const facility=choose(facilities,scopeRole()==="Hospital"?scopeValue():savedFacility);
+  const facilityRows=districtRows.filter(row=>row.facility_id===facility);
+  const medicineIds=distinct(facilityRows,"medicine_id");
+  const medicine=choose(medicineIds,savedMedicine);
+  const medicineName=(facilityRows.find(row=>row.medicine_id===medicine)||{}).medicine_name||"";
+  const history=facilityRows.filter(row=>row.medicine_id===medicine).sort((a,b)=>a.date.localeCompare(b.date));
+  const future=D.forecast.filter(row=>row.district===district&&row.facility_id===facility&&row.medicine_id===medicine).sort((a,b)=>a.date.localeCompare(b.date));
+  const historyRows=history.map(row=>({date:row.date,medicine_demand:row.medicine_demand}));
+  const forecastRows=future.map(row=>({date:row.date,demand:row.demand}));
+  const disabledDistrict=scopeRole()!=="State";
+  const disabledHospital=scopeRole()==="Hospital";
+  return `<section class="panel"><div class="filter-row">
+    ${selectMarkup("forecastDistrict","District",districts.map(value=>({value,label:value})),district,disabledDistrict)}
+    ${selectMarkup("forecastHospital","Hospital",facilities.map(value=>({value,label:value})),facility,disabledHospital)}
+    ${selectMarkup("forecastMedicine","Medicine",medicineIds.map(value=>({value,label:(facilityRows.find(row=>row.medicine_id===value)||{}).medicine_name||value})),medicine)}
+  </div><div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:560px;margin-bottom:16px">
+    ${metricCard("Forecast model WAPE",fmt1(D.metrics.model_wape_pct)+"%","2026 holdout, all evaluated records")}
+    ${metricCard("Simple-average baseline WAPE",fmt1(D.metrics.baseline_wape_pct)+"%","Same test records")}
+  </div><section class="panel" style="padding:12px"><div class="panel-head"><div><h2>Weekly demand: ${esc(medicineName)}</h2><p class="panel-subtitle">${esc(district)} · ${esc(facility)} · recorded values and model forecast</p></div></div>
+    ${forecastChart(history,future,medicineName)}
+  </section></section>
+  ${renderTable("Recorded demand by week",historyRows,[{key:"date",label:"Week date"},{key:"medicine_demand",label:"Recorded demand (units)",format:fmt1}],"recorded-demand.csv")}
+  ${renderTable("Next 13 weeks forecast",forecastRows,[{key:"date",label:"Forecast week"},{key:"demand",label:"Forecast demand (units)",format:fmt1}],"demand-forecast.csv")}`;
+}
+const inventoryColumns=[
+  {key:"district",label:"District"},
+  {key:"facility_id",label:"Hospital"},
+  {key:"facility_type",label:"Facility type"},
+  {key:"medicine_name",label:"Medicine"},
+  {key:"date",label:"Stock record date"},
+  {key:"age_days",label:"Record age (days)",format:fmt},
+  {key:"stock",label:"Stock units",format:fmt},
+  {key:"next_week",label:"Next-week demand",format:fmt1},
+  {key:"need",label:"Required units",format:fmt},
+  {key:"shortage",label:"Shortage units",format:fmt},
+  {key:"excess",label:"Excess units",format:fmt},
+  {key:"expiry_risk_units",label:"Expiry-risk units",format:fmt},
+  {key:"status",label:"Status"}
+];
+function updateInventoryResults(){
+  const query=inventorySearch.trim().toLowerCase();
+  let rows=visibleStock().filter(row=>(inventoryStatus==="All"||row.status===inventoryStatus)
+    &&(!query||[row.district,row.facility_id,row.facility_type,row.medicine_name,row.date,row.status].some(value=>String(value).toLowerCase().includes(query))));
+  const key=inventorySort.key;
+  rows=rows.slice().sort((a,b)=>{
+    const left=a[key],right=b[key];
+    const order=typeof left==="number"&&typeof right==="number"?left-right:String(left??"").localeCompare(String(right??""));
+    return inventorySort.direction==="asc"?order:-order;
+  });
+  csvExports.clear();
+  $("inventoryResults").innerHTML=renderTable("Stock records",rows,inventoryColumns,"inventory.csv",true);
+}
+function renderInventory(){
+  return `<section class="panel"><div class="filter-row">
+    <label class="filter-control search"><span class="field-label">Search stock records</span><input id="inventorySearch" type="search" placeholder="Medicine, hospital, district, or date" value="${esc(inventorySearch)}"></label>
+    <label class="filter-control"><span class="field-label">Status</span><select id="inventoryStatus" aria-label="Status filter">${["All","Shortage","Excess","OK"].map(value=>`<option${value===inventoryStatus?" selected":""}>${value}</option>`).join("")}</select></label>
+  </div><div id="inventoryResults"></div></section>`;
+}
+function renderShortage(){
+  const rows=visibleStock().filter(row=>Number(row.shortage)>0)
+    .sort((a,b)=>Number(b.shortage)-Number(a.shortage)||Number(b.age_days)-Number(a.age_days));
+  return renderTable("Calculated shortage lines",rows,[
+    {key:"district",label:"District"},{key:"facility_id",label:"Hospital"},
+    {key:"medicine_name",label:"Medicine"},{key:"date",label:"Stock record date"},
+    {key:"age_days",label:"Record age (days)",format:fmt},{key:"stock",label:"Stock units",format:fmt},
+    {key:"need",label:"Required units",format:fmt},{key:"shortage",label:"Shortage units",format:fmt}
+  ],"shortage-predictions.csv");
+}
+const transactionColumns=[
+  {key:"date",label:"Record date"},
+  {key:"district",label:"District"},
+  {key:"facility_id",label:"Hospital"},
+  {key:"medicine_name",label:"Medicine"},
+  {key:"opening_stock",label:"Opening stock",format:fmt},
+  {key:"medicine_demand",label:"Recorded demand",format:fmt1},
+  {key:"closing_stock",label:"Closing stock",format:fmt},
+  {key:"stockout",label:"Recorded stock-out",format:value=>Number(value)?"Yes":"No"},
+  {key:"unmet_demand",label:"Unmet demand",format:fmt}
+];
+function renderTransactions(){
+  return `<section class="panel"><div class="filter-row">
+    <label class="filter-control search"><span class="field-label">Search recorded transactions</span><input id="transactionSearch" type="search" placeholder="Medicine, hospital, district, or date" value="${esc(transactionSearch)}"></label>
+  </div><div id="transactionResults"></div></section>`;
+}
+function updateTransactionResults(){
+  const query=transactionSearch.trim().toLowerCase();
+  const filtered=D.transactions.filter(inScope).filter(row=>!query
+    ||[row.date,row.district,row.facility_id,row.medicine_name].some(value=>String(value).toLowerCase().includes(query)))
+    .sort((a,b)=>b.date.localeCompare(a.date)||a.facility_id.localeCompare(b.facility_id));
+  const pageSize=100;
+  const pageCount=Math.ceil(filtered.length/pageSize);
+  transactionPage=Math.min(transactionPage,Math.max(pageCount-1,0));
+  const start=transactionPage*pageSize;
+  const pageRows=filtered.slice(start,start+pageSize);
+  csvExports.clear();
+  const table=renderTable("Recorded stock transactions",pageRows,transactionColumns,"stock-transactions.csv",false,filtered);
+  const range=filtered.length?`${fmt(start+1)}-${fmt(Math.min(start+pageSize,filtered.length))}`:"0";
+  const pageLabel=pageCount?`Page ${fmt(transactionPage+1)} of ${fmt(pageCount)}`:"No pages";
+  $("transactionResults").innerHTML=`<p class="page-note">${fmt(filtered.length)} matching records · showing ${range} · ${pageLabel}</p>${table}
+    <div class="transaction-pager"><span>${pageLabel}</span><div>
+      <button type="button" class="button small" data-action="transaction-prev"${transactionPage===0?" disabled":""}>Previous</button>
+      <button type="button" class="button small" data-action="transaction-next"${transactionPage>=pageCount-1?" disabled":""}>Next</button>
+    </div></div>`;
+}
+function renderAudit(){
+  const rows=auditEntries.map(entry=>({time:entry.time,action:entry.action,details:entry.details}));
+  return `<section class="panel"><div class="panel-head"><div><h2>Session activity</h2><p class="panel-subtitle">Only role changes and demo decisions made in this browser session are shown. No login or server audit exists.</p></div></div>
+    ${renderTable("Recorded demo actions",rows,[
+      {key:"time",label:"Action time"},{key:"action",label:"Action"},{key:"details",label:"Details"}
+    ],"demo-activity.csv")}
+  </section>`;
+}
+function renderRedistribution(){
+  const rows=visibleMoves();
+  const columns=[
+    {key:"from_district",label:"From district"},
+    {key:"source",label:"From hospital"},
+    {key:"district",label:"To district"},
+    {key:"destination",label:"To hospital"},
+    {key:"medicine",label:"Medicine"},
+    {key:"units",label:"Units",format:fmt},
+    {key:"oldest_record_days",label:"Oldest record age (days)",format:fmt}
+  ];
+  const exportControl=addCsv(rows,columns,"transfer-suggestions.csv");
+  const cards=rows.length?`<div class="transfer-list">${rows.map(row=>{
+    const index=D.moves.indexOf(row);
+    const decision=decisions[index]||"";
+    return `<article class="transfer-card"><div><div class="transfer-route"><span>${esc(row.source)} · ${esc(row.from_district)}</span><span class="route-arrow" aria-hidden="true">→</span><span>${esc(row.destination)} · ${esc(row.district)}</span></div>
+      <div class="transfer-meta">${esc(row.medicine)} · ${fmt(row.units)} units · oldest stock record ${fmt(row.oldest_record_days)} days</div>
+      <div class="decision" aria-live="polite">${decision?`${esc(decision)} (demo action only)`:"Not reviewed"} <span class="demo-label">DEMO ACTION ONLY</span></div></div>
+      <div class="transfer-actions"><button type="button" class="button small primary" data-decision="Approved" data-id="${index}">Approve</button><button type="button" class="button small danger" data-decision="Rejected" data-id="${index}">Reject</button></div></article>`;
+  }).join("")}</div>`:`<div class="empty">No transfer suggestions match this role view.</div>`;
+  return `<section class="panel"><div class="panel-head"><div><h2>Suggested transfers (${fmt(rows.length)})</h2><p class="panel-subtitle">Record age is the older of the source and destination stock records.</p></div>${exportControl}</div>${cards}</section>`;
+}
+function groupedBudget(rows){
+  const groups=new Map();
+  rows.forEach(row=>groups.set(row.district,(groups.get(row.district)||0)+(Number(row.quarter_budget)||0)));
+  return [...groups.entries()].map(([district,budget])=>({district,budget})).sort((a,b)=>a.district.localeCompare(b.district));
+}
+function renderProcurement(){
+  const purchases=visiblePurchases();
+  const expiry=visibleStock().filter(row=>Number(row.expiry_risk_units)>0).sort((a,b)=>Number(b.expiry_risk_units)-Number(a.expiry_risk_units));
+  const budgets=groupedBudget(visibleStock());
+  return `${renderTable("Suggested procurement",purchases,[
+    {key:"district",label:"District"},{key:"facility_id",label:"Hospital"},{key:"medicine_name",label:"Medicine"},
+    {key:"units",label:"Units to procure",format:fmt},{key:"cost",label:"Estimated cost (assumed)",format:rupees}
+  ],"procurement.csv")}
+  ${renderTable("Expiry risk",expiry,[
+    {key:"district",label:"District"},{key:"facility_id",label:"Hospital"},{key:"medicine_name",label:"Medicine"},
+    {key:"date",label:"Stock record date"},{key:"days_to_expiry",label:"Assumed days to expiry",format:fmt},
+    {key:"expiry_risk_units",label:"At-risk units",format:fmt}
+  ],"expiry-risk.csv")}
+  ${renderTable("13-week budget by district",budgets,[
+    {key:"district",label:"District"},{key:"budget",label:"Estimated budget (assumed prices)",format:rupees}
+  ],"budget-by-district.csv")}`;
+}
+function drawPage(){
+  const page=pages.find(item=>item.id===currentPage)||pages[0];
+  $("pageTitle").textContent=page.label;
+  $("pageSubtitle").textContent=page.subtitle;
+  $("navigation").querySelectorAll("button").forEach(button=>button.setAttribute("aria-current",button.dataset.page===currentPage?"page":"false"));
+  csvExports.clear();
+  if(currentPage==="overview")$("pageContent").innerHTML=renderOverview();
+  if(currentPage==="forecast")$("pageContent").innerHTML=renderForecast();
+  if(currentPage==="shortage")$("pageContent").innerHTML=renderShortage();
+  if(currentPage==="inventory"){
+    $("pageContent").innerHTML=renderInventory();
+    updateInventoryResults();
+  }
+  if(currentPage==="redistribution")$("pageContent").innerHTML=renderRedistribution();
+  if(currentPage==="procurement")$("pageContent").innerHTML=renderProcurement();
+  if(currentPage==="transactions"){
+    $("pageContent").innerHTML=renderTransactions();
+    updateTransactionResults();
+  }
+  if(currentPage==="audit")$("pageContent").innerHTML=renderAudit();
+  refreshNotificationPanel();
+}
+function updateScopeOptions(){
+  const role=scopeRole();
+  const select=$("scopeSelect");
+  const old=select.value;
+  let options=[];
+  if(role==="Hospital"){
+    $("scopeLabel").textContent="Hospital";
+    options=distinct(D.stock,"facility_id").map(value=>({value,label:`${value} · ${(D.stock.find(row=>row.facility_id===value)||{}).district||""}`}));
+  }else if(role==="District"){
+    $("scopeLabel").textContent="District";
+    options=distinct(D.stock,"district").map(value=>({value,label:value}));
+  }
+  $("scopeField").hidden=role==="State";
+  select.innerHTML=options.map(option=>`<option value="${esc(option.value)}">${esc(option.label)}</option>`).join("");
+  select.value=choose(options.map(option=>option.value),old);
+}
+function logActivity(action,details){
+  auditEntries.unshift({time:new Date().toISOString(),action,details});
+  if(currentPage==="audit")drawPage();
+}
+function notificationItems(){
+  const stock=visibleStock();
+  const shortages=stock.filter(row=>Number(row.shortage)>0);
+  const expiry=stock.filter(row=>Number(row.expiry_risk_units)>0);
+  const moves=visibleMoves();
+  return [
+    {title:"Shortages",count:shortages.length,detail:`${fmt(sum(shortages,"shortage"))} units across ${fmt(shortages.length)} shortage lines.`},
+    {title:"Expiry risk",count:expiry.length,detail:`${fmt(sum(expiry,"expiry_risk_units"))} at-risk units across ${fmt(expiry.length)} records.`},
+    {title:"Transfer suggestions",count:moves.length,detail:`${fmt(moves.length)} suggestions awaiting review.`}
+  ].filter(item=>item.count>0);
+}
+function refreshNotificationPanel(){
+  const items=notificationItems();
+  $("notificationCount").textContent=fmt(items.length);
+  $("notificationsButton").setAttribute("aria-expanded",String(notificationsOpen));
+  const panel=$("notificationPanel");
+  panel.hidden=!notificationsOpen;
+  if(!notificationsOpen)return;
+  panel.innerHTML=`<div class="panel-head"><div><h2>Current data alerts</h2><p class="panel-subtitle">Calculated for the selected role view.</p></div><button type="button" class="button small" data-action="close-notifications">Close</button></div>
+    ${items.length?`<div class="notification-list">${items.map(item=>`<div class="notice-item"><strong>${esc(item.title)} · ${fmt(item.count)}</strong><span>${esc(item.detail)}</span></div>`).join("")}</div>`:`<div class="empty">No shortage, expiry-risk, or transfer records in this view.</div>`}
+    <div class="table-tools" style="margin-top:12px"><button type="button" class="button small" data-action="open-shortage">Review shortages</button><button type="button" class="button small" data-action="open-procurement">Review expiry</button></div>`;
+}
+function reportRows(){
+  const stock=visibleStock();
+  const shortages=stock.filter(row=>Number(row.shortage)>0);
+  const excess=stock.filter(row=>Number(row.excess)>0);
+  return [
+    {metric:"Data as of",value:D.asof},
+    {metric:"Role view",value:scopeRole()},
+    {metric:"Selected scope",value:scopeRole()==="State"?"All districts":scopeValue()},
+    {metric:"Shortage lines",value:shortages.length},
+    {metric:"Excess lines",value:excess.length},
+    {metric:"Suggested transfers",value:visibleMoves().length},
+    {metric:"Units at expiry risk",value:sum(stock,"expiry_risk_units")},
+    {metric:"13-week budget (assumed prices)",value:sum(stock,"quarter_budget")},
+    {metric:"Forecast model WAPE (2026 holdout)",value:D.metrics.model_wape_pct},
+    {metric:"Simple-average baseline WAPE (same holdout)",value:D.metrics.baseline_wape_pct}
+  ];
+}
+function saveCsv(rows,columns,filename){
+  const cell=value=>`"${String(value??"").replace(/"/g,'""')}"`;
+  const lines=[columns.map(column=>cell(column.label)).join(",")];
+  rows.forEach(row=>lines.push(columns.map(column=>cell(row[column.key])).join(",")));
+  const blob=new Blob(["\ufeff"+lines.join("\r\n")],{type:"text/csv;charset=utf-8"});
+  const url=URL.createObjectURL(blob);
+  const link=document.createElement("a");
+  link.href=url;
+  link.download=filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function downloadCsv(id){
+  const data=csvExports.get(id);
+  if(!data)return;
+  saveCsv(data.rows,data.columns,data.filename);
+}
+function init(){
+  $("asof").textContent=D.asof;
+  $("navigation").innerHTML=pages.map(page=>`<button type="button" data-page="${page.id}" aria-current="${page.id===currentPage?"page":"false"}"><span class="nav-dot">${page.icon}</span>${esc(page.label)}</button>`).join("");
+  updateScopeOptions();
+  lastRole=scopeRole();
+  lastScope=scopeValue();
+  $("roleSwitch").addEventListener("change",()=>{
+    updateScopeOptions();
+    lastRole=scopeRole();
+    lastScope=scopeValue();
+    logActivity("Role view changed",lastRole+(lastScope?": "+lastScope:""));
+    drawPage();
+  });
+  $("scopeSelect").addEventListener("change",()=>{
+    lastScope=scopeValue();
+    logActivity("View scope changed",lastRole+": "+lastScope);
+    drawPage();
+  });
+  $("globalSearchForm").addEventListener("submit",event=>{
+    event.preventDefault();
+    inventorySearch=$("globalSearch").value;
+    inventoryStatus="All";
+    currentPage="inventory";
+    logActivity("Global search",inventorySearch||"Empty search");
+    drawPage();
+  });
+  $("pageContent").addEventListener("change",event=>{
+    if(event.target.id==="forecastDistrict"||event.target.id==="forecastHospital"||event.target.id==="forecastMedicine")drawPage();
+    if(event.target.id==="inventoryStatus"){inventoryStatus=event.target.value;updateInventoryResults()}
+  });
+  $("pageContent").addEventListener("input",event=>{
+    if(event.target.id==="inventorySearch"){inventorySearch=event.target.value;updateInventoryResults()}
+    if(event.target.id==="transactionSearch"){transactionSearch=event.target.value;transactionPage=0;updateTransactionResults()}
+  });
+  document.addEventListener("click",event=>{
+    const nav=event.target.closest("[data-page]");
+    if(nav){notificationsOpen=false;currentPage=nav.dataset.page;drawPage();return}
+    if(event.target.closest("#notificationsButton")){notificationsOpen=!notificationsOpen;refreshNotificationPanel();return}
+    const download=event.target.closest("[data-download]");
+    if(download){downloadCsv(download.dataset.download);return}
+    const sort=event.target.closest("[data-sort]");
+    if(sort){const key=sort.dataset.sort;inventorySort={key,direction:inventorySort.key===key&&inventorySort.direction==="asc"?"desc":"asc"};updateInventoryResults();return}
+    const decision=event.target.closest("[data-decision]");
+    if(decision){
+      decisions[decision.dataset.id]=decision.dataset.decision;
+      const move=D.moves[Number(decision.dataset.id)];
+      logActivity(`Transfer suggestion ${decision.dataset.decision.toLowerCase()}`,`${move.medicine}: ${move.units} units from ${move.source} to ${move.destination} (demo action only)`);
+      drawPage();
+      return;
+    }
+    const action=event.target.closest("[data-action]");
+    if(!action)return;
+    if(action.dataset.action==="close-notifications"){notificationsOpen=false;refreshNotificationPanel();return}
+    if(action.dataset.action==="open-shortage"){notificationsOpen=false;currentPage="shortage";drawPage();return}
+    if(action.dataset.action==="open-procurement"){notificationsOpen=false;currentPage="procurement";drawPage();return}
+    if(action.dataset.action==="transaction-prev"){transactionPage=Math.max(0,transactionPage-1);updateTransactionResults();return}
+    if(action.dataset.action==="transaction-next"){transactionPage+=1;updateTransactionResults();return}
+    if(action.dataset.action==="print-report"){window.print();return}
+    if(action.dataset.action==="generate-report"){
+      saveCsv(reportRows(),[{key:"metric",label:"Report measure"},{key:"value",label:"Value"}],"medstock-summary.csv");
+    }
+  });
+  drawPage();
+}
+init();
+</script>
+</body>
+</html>

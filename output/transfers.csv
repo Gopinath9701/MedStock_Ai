@@ -1,0 +1,48 @@
+medicine,source,destination,from_district,district,units,oldest_record_days
+Paracetamol 500mg Tablets,AP-D03-PHC03,AP-D23-DH01,Ananthapuramu,Sri Sathya Sai,14,224
+ORS Sachets,AP-D03-PHC02,AP-D03-DH01,Ananthapuramu,Ananthapuramu,13,294
+ORS Sachets,AP-D03-CHC02,AP-D03-DH01,Ananthapuramu,Ananthapuramu,109,126
+ORS Sachets,AP-D23-CHC01,AP-D03-DH01,Sri Sathya Sai,Ananthapuramu,10,210
+"Gloves (Examination, pair)",AP-D23-AH01,AP-D03-DH01,Sri Sathya Sai,Ananthapuramu,16,343
+Zinc Tablets 20mg,AP-D23-CHC01,AP-D23-DH01,Sri Sathya Sai,Sri Sathya Sai,16,665
+Antibiotic - Azithromycin 500mg,AP-D23-PHC01,AP-D03-DH01,Sri Sathya Sai,Ananthapuramu,3,448
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-CHC02,AP-D23-DH01,Ananthapuramu,Sri Sathya Sai,50,161
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D23-DH01,Ananthapuramu,Sri Sathya Sai,27,84
+ORS Sachets,AP-D23-CHC01,AP-D23-DH01,Sri Sathya Sai,Sri Sathya Sai,73,693
+N95 Masks,AP-D23-CHC02,AP-D23-DH01,Sri Sathya Sai,Sri Sathya Sai,57,532
+ORS Sachets,AP-D23-CHC01,AP-D23-AH01,Sri Sathya Sai,Sri Sathya Sai,37,294
+Diagnostic Test Kit (Rapid),AP-D23-PHC02,AP-D23-DH01,Sri Sathya Sai,Sri Sathya Sai,6,357
+Diagnostic Test Kit (Rapid),AP-D23-AH01,AP-D23-DH01,Sri Sathya Sai,Sri Sathya Sai,1,203
+Diagnostic Test Kit (Rapid),AP-D03-DH01,AP-D23-DH01,Ananthapuramu,Sri Sathya Sai,27,952
+Diagnostic Test Kit (Rapid),AP-D03-PHC03,AP-D23-DH01,Ananthapuramu,Sri Sathya Sai,3,161
+N95 Masks,AP-D03-DH01,AP-D03-CHC02,Ananthapuramu,Ananthapuramu,22,273
+N95 Masks,AP-D03-AH01,AP-D03-CHC02,Ananthapuramu,Ananthapuramu,12,532
+N95 Masks,AP-D23-CHC02,AP-D03-CHC02,Sri Sathya Sai,Ananthapuramu,3,336
+N95 Masks,AP-D23-CHC02,AP-D23-AH01,Sri Sathya Sai,Sri Sathya Sai,28,532
+Sample Collection Kits,AP-D23-DH01,AP-D23-CHC01,Sri Sathya Sai,Sri Sathya Sai,3,189
+Sample Collection Kits,AP-D23-PHC03,AP-D23-CHC01,Sri Sathya Sai,Sri Sathya Sai,11,700
+Sample Collection Kits,AP-D03-PHC03,AP-D23-CHC01,Ananthapuramu,Sri Sathya Sai,5,189
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D23-CHC01,Ananthapuramu,Sri Sathya Sai,17,231
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D23-CHC02,Ananthapuramu,Sri Sathya Sai,16,210
+Oseltamivir 75mg Capsules,AP-D23-CHC01,AP-D23-AH01,Sri Sathya Sai,Sri Sathya Sai,1,700
+Oseltamivir 75mg Capsules,AP-D03-PHC02,AP-D23-AH01,Ananthapuramu,Sri Sathya Sai,11,700
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D03-PHC01,Ananthapuramu,Ananthapuramu,12,119
+Oseltamivir 75mg Capsules,AP-D03-CHC01,AP-D23-CHC02,Ananthapuramu,Sri Sathya Sai,2,273
+Dengue Testing Kit (NS1/IgM),AP-D03-PHC02,AP-D03-CHC01,Ananthapuramu,Ananthapuramu,10,868
+Antimalarial ACT (Artemether-Lumefantrine),AP-D03-CHC01,AP-D03-DH01,Ananthapuramu,Ananthapuramu,7,1344
+Antimalarial ACT (Artemether-Lumefantrine),AP-D23-PHC01,AP-D03-DH01,Sri Sathya Sai,Ananthapuramu,3,1344
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D23-PHC02,Ananthapuramu,Sri Sathya Sai,9,84
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D03-AH01,Ananthapuramu,Ananthapuramu,9,707
+Antibiotic - Ceftriaxone 1g Injection,AP-D03-PHC03,AP-D03-DH01,Ananthapuramu,Ananthapuramu,8,539
+Dengue Testing Kit (NS1/IgM),AP-D03-PHC02,AP-D23-PHC03,Ananthapuramu,Sri Sathya Sai,8,868
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D23-AH01,Ananthapuramu,Sri Sathya Sai,8,294
+Dengue Testing Kit (NS1/IgM),AP-D03-PHC02,AP-D03-AH01,Ananthapuramu,Ananthapuramu,3,868
+IV Fluids (Normal Saline/Ringer Lactate),AP-D03-DH01,AP-D03-PHC02,Ananthapuramu,Ananthapuramu,4,84
+Antibiotic - Ceftriaxone 1g Injection,AP-D03-PHC03,AP-D03-CHC01,Ananthapuramu,Ananthapuramu,5,539
+Sample Collection Kits,AP-D03-PHC03,AP-D03-CHC01,Ananthapuramu,Ananthapuramu,5,189
+PPE Kits,AP-D03-PHC02,AP-D03-CHC01,Ananthapuramu,Ananthapuramu,3,1043
+PPE Kits,AP-D23-PHC02,AP-D03-CHC01,Sri Sathya Sai,Ananthapuramu,2,819
+PPE Kits,AP-D23-PHC02,AP-D03-AH01,Sri Sathya Sai,Ananthapuramu,3,672
+PPE Kits,AP-D23-PHC02,AP-D23-PHC03,Sri Sathya Sai,Sri Sathya Sai,2,1225
+Antimalarial ACT (Artemether-Lumefantrine),AP-D23-PHC01,AP-D23-PHC03,Sri Sathya Sai,Sri Sathya Sai,1,350
+Sample Collection Kits,AP-D03-PHC03,AP-D03-AH01,Ananthapuramu,Ananthapuramu,1,350

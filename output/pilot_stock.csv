@@ -1,0 +1,170 @@
+district,facility_id,facility_type,medicine_id,medicine_name,medicine_category,date,age_days,stock,next_week,need,shortage,excess,status,days_to_expiry,expiry_risk_units,quarter_demand,quarter_budget
+Ananthapuramu,AP-D03-CHC01,CHC,M14,"Gloves (Examination, pair)",Protective Equipment,2022-04-25,1701,9,35.9,60.0,51,0,Shortage,176,0,428.0,8417.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2022-05-23,1673,3,13.0,18.0,15,0,Shortage,301,0,144.0,6336.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M14,"Gloves (Examination, pair)",Protective Equipment,2022-07-25,1610,11,17.1,22.0,11,0,Shortage,116,0,206.0,3743.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M12,PPE Kits,Protective Equipment,2022-10-24,1519,11,5.1,9.0,0,0,OK,257,0,52.0,774.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M14,"Gloves (Examination, pair)",Protective Equipment,2023-02-13,1407,72,48.9,60.0,0,0,OK,74,0,585.0,9956.0
+Ananthapuramu,AP-D03-CHC02,CHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2023-03-06,1386,41,23.7,30.0,0,0,OK,292,0,266.0,10164.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M09,Antibiotic - Doxycycline 100mg,Antibiotic,2023-03-13,1379,16,8.8,16.0,0,0,OK,262,0,90.0,760.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M14,"Gloves (Examination, pair)",Protective Equipment,2023-03-13,1379,16,17.1,26.0,10,0,Shortage,86,0,206.0,3724.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M05,Antimalarial ACT (Artemether-Lumefantrine),Antimalarial,2023-04-17,1344,6,13.7,16.0,10,0,Shortage,539,0,138.0,3752.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M02,ORS Sachets,Rehydration Therapy,2023-04-24,1337,4,19.4,38.0,34,0,Shortage,229,0,202.0,7474.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2023-07-24,1246,42,21.1,25.0,0,0,OK,83,0,227.0,9588.0
+Ananthapuramu,AP-D03-PHC01,PHC,M15,Sample Collection Kits,Sample Collection Supplies,2023-07-31,1239,14,5.4,8.0,0,0,OK,341,0,52.0,200.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M12,PPE Kits,Protective Equipment,2023-08-14,1225,8,5.1,10.0,2,0,Shortage,203,0,52.0,828.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M09,Antibiotic - Doxycycline 100mg,Antibiotic,2023-10-09,1169,22,8.8,15.0,0,0,OK,274,0,90.0,700.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2023-10-23,1155,15,12.0,20.0,5,0,Shortage,95,0,115.0,5202.0
+Ananthapuramu,AP-D03-CHC01,CHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2023-10-23,1155,10,10.6,13.0,3,0,Shortage,430,0,104.0,1728.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2023-10-30,1148,14,9.5,17.0,3,0,Shortage,508,0,97.0,2210.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2023-12-11,1106,15,12.5,22.0,7,0,Shortage,259,0,123.0,5610.0
+Ananthapuramu,AP-D03-PHC02,PHC,M12,PPE Kits,Protective Equipment,2024-02-12,1043,15,4.1,7.0,0,3,Excess,78,0,39.0,468.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M15,Sample Collection Kits,Sample Collection Supplies,2024-03-04,1022,108,16.6,27.0,0,64,Excess,370,0,180.0,410.0
+Ananthapuramu,AP-D03-PHC01,PHC,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2024-04-15,980,6,5.8,8.0,2,0,Shortage,69,0,49.0,2295.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2024-04-22,973,30,24.2,41.0,11,0,Shortage,147,0,270.0,10824.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M06,Diagnostic Test Kit (Rapid),Diagnostics,2024-05-13,952,73,16.4,29.0,0,27,Excess,148,0,168.0,1926.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M13,N95 Masks,Protective Equipment,2024-07-29,875,0,13.5,20.0,20,0,Shortage,493,0,143.0,5439.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2024-07-29,875,4,14.8,32.0,28,0,Shortage,108,0,182.0,6256.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2024-07-29,875,15,6.4,9.0,0,0,OK,65,0,61.0,1248.0
+Ananthapuramu,AP-D03-PHC03,PHC,M09,Antibiotic - Doxycycline 100mg,Antibiotic,2024-07-29,875,6,4.1,8.0,2,0,Shortage,410,0,29.0,250.0
+Ananthapuramu,AP-D03-PHC02,PHC,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2024-08-05,868,36,5.8,9.0,0,21,Excess,346,0,49.0,765.0
+Ananthapuramu,AP-D03-CHC01,CHC,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2024-08-19,854,4,11.5,14.0,10,0,Shortage,62,0,110.0,5508.0
+Ananthapuramu,AP-D03-CHC01,CHC,M12,PPE Kits,Protective Equipment,2024-09-23,819,6,8.4,11.0,5,0,Shortage,83,0,83.0,1422.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2024-09-30,812,6,11.0,13.0,7,0,Shortage,74,0,102.0,4998.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M09,Antibiotic - Doxycycline 100mg,Antibiotic,2024-10-28,784,0,13.6,16.0,16,0,Shortage,356,0,140.0,1420.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M11,Oseltamivir 75mg Capsules,Antiviral,2024-11-11,770,12,6.4,12.0,0,0,OK,235,0,66.0,1848.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2024-11-18,763,7,11.7,18.0,11,0,Shortage,180,0,117.0,2016.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2025-01-13,707,23,21.8,32.0,9,0,Shortage,118,0,238.0,10350.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M15,Sample Collection Kits,Sample Collection Supplies,2025-01-20,700,31,6.4,13.0,0,11,Excess,465,0,66.0,185.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M07,Dengue Testing Kit (NS1/IgM),Diagnostics,2025-01-20,700,2,6.8,10.0,8,0,Shortage,445,0,62.0,3162.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M11,Oseltamivir 75mg Capsules,Antiviral,2025-01-20,700,5,11.2,17.0,12,0,Shortage,172,0,114.0,3729.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M02,ORS Sachets,Rehydration Therapy,2025-01-27,693,32,100.4,105.0,73,0,Shortage,480,0,1034.0,37222.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M13,N95 Masks,Protective Equipment,2025-01-27,693,30,13.2,21.0,0,0,OK,107,0,140.0,4218.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M12,PPE Kits,Protective Equipment,2025-02-17,672,33,5.1,9.0,0,18,Excess,215,0,52.0,378.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2025-02-24,665,72,24.7,31.0,0,16,Excess,86,0,279.0,9372.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M05,Antimalarial ACT (Artemether-Lumefantrine),Antimalarial,2025-03-17,644,13,9.7,15.0,2,0,Shortage,329,0,95.0,2352.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2025-04-07,623,135,60.8,90.0,0,0,OK,332,0,717.0,20774.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M03,Zinc Tablets 20mg,Micronutrient Supplement,2025-06-02,567,39,39.4,50.0,11,0,Shortage,53,0,463.0,19096.0
+Ananthapuramu,AP-D03-PHC01,PHC,M11,Oseltamivir 75mg Capsules,Antiviral,2025-06-16,553,2,5.4,9.0,7,0,Shortage,414,0,52.0,1716.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2025-06-23,546,13,13.2,18.0,5,0,Shortage,290,0,144.0,3458.0
+Ananthapuramu,AP-D03-PHC03,PHC,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2025-06-30,539,17,0.2,3.0,0,13,Excess,125,13,1.0,0.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M13,N95 Masks,Protective Equipment,2025-07-07,532,17,30.5,51.0,34,0,Shortage,127,0,340.0,12543.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M13,N95 Masks,Protective Equipment,2025-07-07,532,27,57.3,84.0,57,0,Shortage,370,0,670.0,24753.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2025-07-07,532,23,25.9,41.0,18,0,Shortage,434,0,305.0,9962.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M13,N95 Masks,Protective Equipment,2025-07-07,532,104,37.5,54.0,0,12,Excess,272,0,426.0,12506.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M14,"Gloves (Examination, pair)",Protective Equipment,2025-07-07,532,30,42.2,65.0,35,0,Shortage,77,0,509.0,9519.0
+Ananthapuramu,AP-D03-PHC02,PHC,M13,N95 Masks,Protective Equipment,2025-07-07,532,11,12.2,16.0,5,0,Shortage,506,0,126.0,4329.0
+Ananthapuramu,AP-D03-CHC02,CHC,M14,"Gloves (Examination, pair)",Protective Equipment,2025-07-14,525,45,28.4,37.0,0,0,OK,200,0,334.0,5643.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M09,Antibiotic - Doxycycline 100mg,Antibiotic,2025-07-21,518,8,15.3,27.0,19,0,Shortage,115,0,162.0,1560.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M14,"Gloves (Examination, pair)",Protective Equipment,2025-07-21,518,24,17.1,26.0,2,0,Shortage,70,0,206.0,3534.0
+Ananthapuramu,AP-D03-CHC02,CHC,M12,PPE Kits,Protective Equipment,2025-07-21,518,15,8.4,12.0,0,0,OK,296,0,83.0,1260.0
+Ananthapuramu,AP-D03-CHC02,CHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2025-08-18,490,0,10.9,17.0,17,0,Shortage,184,0,108.0,2016.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M11,Oseltamivir 75mg Capsules,Antiviral,2025-08-25,483,11,10.1,14.0,3,0,Shortage,382,0,101.0,3069.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M13,N95 Masks,Protective Equipment,2025-09-15,462,44,25.3,46.0,2,0,Shortage,456,0,278.0,8991.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2025-09-29,448,48,14.8,30.0,0,3,Excess,203,0,182.0,4760.0
+Ananthapuramu,AP-D03-CHC02,CHC,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2025-10-13,434,14,8.4,11.0,0,0,OK,230,0,83.0,1846.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2025-10-20,427,15,59.7,94.0,79,0,Shortage,203,0,710.0,24786.0
+Ananthapuramu,AP-D03-PHC03,PHC,M11,Oseltamivir 75mg Capsules,Antiviral,2025-10-20,427,7,2.5,6.0,0,0,OK,108,0,17.0,396.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M15,Sample Collection Kits,Sample Collection Supplies,2025-10-27,420,18,6.4,13.0,0,0,OK,254,0,66.0,250.0
+Ananthapuramu,AP-D03-PHC02,PHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2025-10-27,420,3,5.4,8.0,5,0,Shortage,382,0,48.0,846.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2025-11-10,406,3,6.4,12.0,9,0,Shortage,251,0,61.0,1080.0
+Ananthapuramu,AP-D03-PHC03,PHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2025-12-01,385,10,12.0,14.0,4,0,Shortage,87,0,124.0,5336.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2025-12-29,357,25,6.4,12.0,0,6,Excess,45,0,61.0,684.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2025-12-29,357,0,37.9,56.0,56,0,Shortage,402,0,455.0,16082.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M11,Oseltamivir 75mg Capsules,Antiviral,2026-01-05,350,22,17.1,23.0,1,0,Shortage,372,0,182.0,5445.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M05,Antimalarial ACT (Artemether-Lumefantrine),Antimalarial,2026-01-05,350,9,5.2,11.0,2,0,Shortage,489,0,48.0,1148.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M15,Sample Collection Kits,Sample Collection Supplies,2026-01-05,350,16,10.6,17.0,1,0,Shortage,240,0,107.0,485.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M14,"Gloves (Examination, pair)",Protective Equipment,2026-01-12,343,120,42.4,61.0,0,16,Excess,437,0,512.0,7790.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-01-12,343,4,6.4,12.0,8,0,Shortage,377,0,61.0,1062.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M14,"Gloves (Examination, pair)",Protective Equipment,2026-01-12,343,0,62.5,94.0,94,0,Shortage,308,0,734.0,14535.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M13,N95 Masks,Protective Equipment,2026-01-19,336,150,24.5,37.0,0,88,Excess,111,0,265.0,4588.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M02,ORS Sachets,Rehydration Therapy,2026-01-19,336,106,46.2,69.0,0,0,OK,438,0,511.0,15799.0
+Ananthapuramu,AP-D03-PHC02,PHC,M11,Oseltamivir 75mg Capsules,Antiviral,2026-01-19,336,25,5.4,8.0,0,11,Excess,83,0,52.0,957.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M15,Sample Collection Kits,Sample Collection Supplies,2026-01-26,329,30,11.2,19.0,0,0,OK,133,0,114.0,450.0
+Ananthapuramu,AP-D03-PHC03,PHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-02-02,322,28,13.4,20.0,0,0,OK,340,0,162.0,4624.0
+Ananthapuramu,AP-D03-PHC01,PHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-02-09,315,22,13.8,16.0,0,0,OK,78,0,168.0,5032.0
+Ananthapuramu,AP-D03-PHC03,PHC,M13,N95 Masks,Protective Equipment,2026-02-09,315,31,13.5,22.0,0,0,OK,356,0,141.0,4218.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-02-16,308,0,40.0,42.0,42,0,Shortage,224,0,485.0,16558.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M02,ORS Sachets,Rehydration Therapy,2026-03-02,294,31,45.8,82.0,51,0,Shortage,492,0,507.0,18204.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-03-02,294,26,22.1,34.0,8,0,Shortage,158,0,237.0,9936.0
+Ananthapuramu,AP-D03-PHC02,PHC,M02,ORS Sachets,Rehydration Therapy,2026-03-02,294,61,19.7,28.0,0,13,Excess,170,0,206.0,5661.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M02,ORS Sachets,Rehydration Therapy,2026-03-09,287,9,19.4,31.0,22,0,Shortage,164,0,202.0,7363.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-03-09,287,12,10.0,14.0,2,0,Shortage,139,0,99.0,4094.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M11,Oseltamivir 75mg Capsules,Antiviral,2026-03-16,280,34,16.9,25.0,0,0,OK,127,0,184.0,5214.0
+Ananthapuramu,AP-D03-PHC01,PHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-03-16,280,17,34.0,36.0,19,0,Shortage,321,0,376.0,2888.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M11,Oseltamivir 75mg Capsules,Antiviral,2026-03-23,273,5,11.7,16.0,11,0,Shortage,464,0,122.0,3927.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M13,N95 Masks,Protective Equipment,2026-03-23,273,158,56.9,79.0,0,22,Excess,204,0,661.0,19425.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-03-30,266,63,39.3,67.0,4,0,Shortage,401,0,464.0,18084.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M02,ORS Sachets,Rehydration Therapy,2026-03-30,266,24,38.5,53.0,29,0,Shortage,26,0,432.0,15614.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2026-04-06,259,8,5.1,9.0,1,0,Shortage,138,0,52.0,1196.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M11,Oseltamivir 75mg Capsules,Antiviral,2026-04-13,252,9,6.4,11.0,2,0,Shortage,332,0,66.0,1947.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2026-04-20,245,6,7.4,10.0,4,0,Shortage,213,0,74.0,1820.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-04-20,245,14,6.4,10.0,0,0,OK,157,0,66.0,270.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-04-20,245,206,200.9,215.0,9,0,Shortage,223,0,2251.0,16472.0
+Ananthapuramu,AP-D03-CHC02,CHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-04-27,238,0,55.5,58.0,58,0,Shortage,524,0,665.0,5336.0
+Ananthapuramu,AP-D03-CHC02,CHC,M13,N95 Masks,Protective Equipment,2026-04-27,238,0,28.3,37.0,37,0,Shortage,369,0,310.0,11766.0
+Ananthapuramu,AP-D03-PHC01,PHC,M02,ORS Sachets,Rehydration Therapy,2026-04-27,238,41,19.4,27.0,0,0,OK,384,0,203.0,6253.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-05-04,231,5,16.7,22.0,17,0,Shortage,69,0,171.0,7728.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M12,PPE Kits,Protective Equipment,2026-05-04,231,6,6.4,9.0,3,0,Shortage,183,0,61.0,1026.0
+Ananthapuramu,AP-D03-PHC03,PHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-05-11,224,103,35.4,53.0,0,14,Excess,329,0,381.0,2320.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M14,"Gloves (Examination, pair)",Protective Equipment,2026-05-18,217,16,28.9,44.0,28,0,Shortage,164,0,341.0,6213.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M02,ORS Sachets,Rehydration Therapy,2026-05-25,210,217,38.2,58.0,0,120,Excess,409,0,431.0,8436.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-05-25,210,17,16.9,33.0,16,0,Shortage,251,0,174.0,7498.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-05-25,210,131,133.6,198.0,67,0,Shortage,239,0,1557.0,11920.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-06-01,203,36,11.2,23.0,0,1,Excess,380,0,109.0,1458.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-06-01,203,11,10.0,17.0,6,0,Shortage,90,0,99.0,4140.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-06-08,196,41,56.5,72.0,31,0,Shortage,424,0,665.0,28116.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-06-15,189,2,11.7,21.0,19,0,Shortage,477,0,122.0,610.0
+Ananthapuramu,AP-D03-PHC02,PHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-06-15,189,13,13.8,22.0,9,0,Shortage,222,0,168.0,5474.0
+Ananthapuramu,AP-D03-PHC03,PHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-06-15,189,22,2.5,5.0,0,14,Excess,108,0,17.0,0.0
+Ananthapuramu,AP-D03-AH01,Area Hospital,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-06-29,175,3,10.1,13.0,10,0,Shortage,369,0,96.0,1710.0
+Ananthapuramu,AP-D03-CHC01,CHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-06-29,175,14,23.7,30.0,16,0,Shortage,102,0,266.0,11352.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-07-06,168,36,30.1,55.0,19,0,Shortage,68,0,326.0,2416.0
+Ananthapuramu,AP-D03-CHC01,CHC,M13,N95 Masks,Protective Equipment,2026-07-06,168,0,23.9,27.0,27,0,Shortage,467,0,262.0,9805.0
+Ananthapuramu,AP-D03-PHC01,PHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-07-06,168,24,12.0,14.0,0,0,OK,58,0,131.0,4796.0
+Ananthapuramu,AP-D03-PHC01,PHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-07-06,168,0,5.4,9.0,9,0,Shortage,306,0,48.0,900.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M12,PPE Kits,Protective Equipment,2026-07-13,161,30,7.4,13.0,0,9,Excess,472,0,74.0,828.0
+Ananthapuramu,AP-D03-CHC02,CHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-07-13,161,88,15.6,22.0,0,50,Excess,72,0,158.0,3496.0
+Ananthapuramu,AP-D03-PHC02,PHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-07-13,161,11,5.4,8.0,0,0,OK,332,0,52.0,215.0
+Ananthapuramu,AP-D03-PHC03,PHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-07-13,161,11,2.5,5.0,0,3,Excess,262,0,12.0,54.0
+Ananthapuramu,AP-D03-CHC01,CHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-07-20,154,23,55.5,60.0,37,0,Shortage,387,0,665.0,5168.0
+Ananthapuramu,AP-D03-PHC03,PHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-07-20,154,0,13.1,19.0,19,0,Shortage,342,0,145.0,6468.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M11,Oseltamivir 75mg Capsules,Antiviral,2026-07-27,147,29,11.7,16.0,0,1,Excess,144,0,122.0,3135.0
+Sri Sathya Sai,AP-D23-AH01,Area Hospital,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-07-27,147,89,104.7,147.0,58,0,Shortage,522,0,1178.0,9048.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-07-27,147,0,53.2,100.0,100,0,Shortage,27,0,608.0,5056.0
+Ananthapuramu,AP-D03-CHC01,CHC,M02,ORS Sachets,Rehydration Therapy,2026-07-27,147,93,40.6,62.0,0,0,OK,27,0,460.0,14134.0
+Ananthapuramu,AP-D03-CHC01,CHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-07-27,147,20,15.6,22.0,2,0,Shortage,364,0,158.0,6624.0
+Ananthapuramu,AP-D03-CHC02,CHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-07-27,147,16,10.6,14.0,0,0,OK,268,0,109.0,480.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-08-03,140,106,53.2,95.0,0,0,OK,269,0,608.0,4288.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2026-08-17,126,2,5.1,8.0,6,0,Shortage,84,0,52.0,1352.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M02,ORS Sachets,Rehydration Therapy,2026-08-17,126,0,95.3,132.0,132,0,Shortage,357,0,998.0,38258.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-08-24,119,0,188.3,257.0,257,0,Shortage,182,0,2131.0,17592.0
+Ananthapuramu,AP-D03-CHC01,CHC,M11,Oseltamivir 75mg Capsules,Antiviral,2026-08-24,119,28,10.6,15.0,0,2,Excess,125,0,109.0,2739.0
+Ananthapuramu,AP-D03-PHC01,PHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-08-24,119,0,9.0,12.0,12,0,Shortage,39,0,86.0,4094.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M05,Antimalarial ACT (Artemether-Lumefantrine),Antimalarial,2026-08-31,112,21,5.2,11.0,0,4,Excess,194,0,48.0,812.0
+Ananthapuramu,AP-D03-CHC01,CHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-08-31,112,8,10.6,13.0,5,0,Shortage,44,0,109.0,515.0
+Ananthapuramu,AP-D03-CHC02,CHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-09-07,105,29,25.7,28.0,0,0,OK,217,0,306.0,9486.0
+Ananthapuramu,AP-D03-CHC01,CHC,M05,Antimalarial ACT (Artemether-Lumefantrine),Antimalarial,2026-09-07,105,27,8.7,11.0,0,7,Excess,152,0,81.0,1568.0
+Sri Sathya Sai,AP-D23-CHC01,CHC,M14,"Gloves (Examination, pair)",Protective Equipment,2026-09-14,98,27,29.6,43.0,16,0,Shortage,471,0,345.0,6118.0
+Ananthapuramu,AP-D03-PHC02,PHC,M14,"Gloves (Examination, pair)",Protective Equipment,2026-09-14,98,12,16.6,24.0,12,0,Shortage,283,0,199.0,3591.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2026-09-28,84,7,12.4,15.0,8,0,Shortage,224,0,134.0,3354.0
+Ananthapuramu,AP-D03-DH01,District Hospital,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-09-28,84,194,36.8,55.0,0,102,Excess,346,0,418.0,11132.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-10-05,77,9,10.0,18.0,9,0,Shortage,39,0,99.0,4232.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-10-05,77,5,14.8,28.0,23,0,Shortage,366,0,182.0,6086.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-10-05,77,5,11.7,21.0,16,0,Shortage,284,0,117.0,2052.0
+Ananthapuramu,AP-D03-PHC02,PHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-10-05,77,35,35.0,59.0,24,0,Shortage,197,0,389.0,2944.0
+Ananthapuramu,AP-D03-CHC01,CHC,M10,Antibiotic - Ceftriaxone 1g Injection,Antibiotic,2026-10-12,70,5,8.4,11.0,6,0,Shortage,115,0,83.0,2080.0
+Ananthapuramu,AP-D03-PHC01,PHC,M14,"Gloves (Examination, pair)",Protective Equipment,2026-10-26,56,8,16.6,19.0,11,0,Shortage,540,0,199.0,3667.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M15,Sample Collection Kits,Sample Collection Supplies,2026-11-02,49,45,18.5,23.0,0,3,Excess,206,0,200.0,795.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-11-02,49,0,30.5,50.0,50,0,Shortage,429,0,331.0,2664.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-11-09,42,0,49.3,80.0,80,0,Shortage,304,0,579.0,26180.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M01,Paracetamol 500mg Tablets,Analgesic/Antipyretic,2026-11-30,21,0,30.1,67.0,67,0,Shortage,185,0,326.0,2624.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M06,Diagnostic Test Kit (Rapid),Diagnostics,2026-11-30,21,0,17.1,38.0,38,0,Shortage,245,0,177.0,3384.0
+Sri Sathya Sai,AP-D23-PHC02,PHC,M03,Zinc Tablets 20mg,Micronutrient Supplement,2026-11-30,21,0,13.0,28.0,28,0,Shortage,208,0,144.0,6468.0
+Sri Sathya Sai,AP-D23-DH01,District Hospital,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-11-30,21,0,37.5,77.0,77,0,Shortage,63,0,427.0,20470.0
+Ananthapuramu,AP-D03-CHC02,CHC,M02,ORS Sachets,Rehydration Therapy,2026-11-30,21,205,37.7,58.0,0,109,Excess,453,0,422.0,8547.0
+Sri Sathya Sai,AP-D23-PHC03,PHC,M02,ORS Sachets,Rehydration Therapy,2026-12-07,14,0,20.0,47.0,47,0,Shortage,45,0,206.0,7770.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-12-07,14,0,25.9,61.0,61,0,Shortage,326,0,305.0,10778.0
+Sri Sathya Sai,AP-D23-CHC02,CHC,M15,Sample Collection Kits,Sample Collection Supplies,2026-12-14,7,21,11.7,16.0,0,0,OK,210,0,122.0,525.0
+Sri Sathya Sai,AP-D23-PHC01,PHC,M13,N95 Masks,Protective Equipment,2026-12-21,0,14,13.2,21.0,7,0,Shortage,117,0,140.0,4736.0
+Ananthapuramu,AP-D03-CHC01,CHC,M08,Antibiotic - Azithromycin 500mg,Antibiotic,2026-12-21,0,41,25.7,33.0,0,0,OK,445,0,306.0,9112.0
+Ananthapuramu,AP-D03-PHC02,PHC,M04,IV Fluids (Normal Saline/Ringer Lactate),Parenteral Fluids,2026-12-21,0,5,9.0,12.0,7,0,Shortage,35,0,86.0,3864.0

@@ -1,0 +1,86 @@
+district,facility_id,medicine_name,units,cost
+Ananthapuramu,AP-D03-CHC01,"Gloves (Examination, pair)",51,969
+Sri Sathya Sai,AP-D23-PHC01,Zinc Tablets 20mg,15,660
+Sri Sathya Sai,AP-D23-PHC03,"Gloves (Examination, pair)",11,209
+Sri Sathya Sai,AP-D23-PHC02,"Gloves (Examination, pair)",10,190
+Sri Sathya Sai,AP-D23-PHC01,ORS Sachets,34,1258
+Sri Sathya Sai,AP-D23-AH01,Dengue Testing Kit (NS1/IgM),5,255
+Ananthapuramu,AP-D03-CHC01,Diagnostic Test Kit (Rapid),3,54
+Sri Sathya Sai,AP-D23-CHC02,Antibiotic - Ceftriaxone 1g Injection,3,78
+Sri Sathya Sai,AP-D23-CHC01,Dengue Testing Kit (NS1/IgM),7,357
+Ananthapuramu,AP-D03-PHC01,Dengue Testing Kit (NS1/IgM),2,102
+Sri Sathya Sai,AP-D23-CHC02,Zinc Tablets 20mg,11,484
+Sri Sathya Sai,AP-D23-PHC02,N95 Masks,20,740
+Sri Sathya Sai,AP-D23-PHC03,Antibiotic - Azithromycin 500mg,28,952
+Ananthapuramu,AP-D03-PHC03,Antibiotic - Doxycycline 100mg,2,20
+Ananthapuramu,AP-D03-AH01,Dengue Testing Kit (NS1/IgM),4,204
+Ananthapuramu,AP-D03-AH01,Antibiotic - Doxycycline 100mg,16,160
+Sri Sathya Sai,AP-D23-CHC01,Diagnostic Test Kit (Rapid),11,198
+Sri Sathya Sai,AP-D23-CHC01,Antimalarial ACT (Artemether-Lumefantrine),2,56
+Ananthapuramu,AP-D03-AH01,Zinc Tablets 20mg,11,484
+Ananthapuramu,AP-D03-PHC01,Oseltamivir 75mg Capsules,7,231
+Sri Sathya Sai,AP-D23-DH01,Antibiotic - Ceftriaxone 1g Injection,5,130
+Sri Sathya Sai,AP-D23-AH01,N95 Masks,6,222
+Sri Sathya Sai,AP-D23-CHC01,Antibiotic - Azithromycin 500mg,18,612
+Ananthapuramu,AP-D03-AH01,"Gloves (Examination, pair)",35,665
+Ananthapuramu,AP-D03-PHC02,N95 Masks,5,185
+Sri Sathya Sai,AP-D23-CHC02,Antibiotic - Doxycycline 100mg,19,190
+Sri Sathya Sai,AP-D23-PHC01,"Gloves (Examination, pair)",2,38
+Ananthapuramu,AP-D03-CHC02,Diagnostic Test Kit (Rapid),17,306
+Ananthapuramu,AP-D03-AH01,Oseltamivir 75mg Capsules,3,99
+Sri Sathya Sai,AP-D23-CHC01,N95 Masks,2,74
+Ananthapuramu,AP-D03-DH01,Antibiotic - Azithromycin 500mg,76,2584
+Ananthapuramu,AP-D03-PHC02,Diagnostic Test Kit (Rapid),5,90
+Sri Sathya Sai,AP-D23-PHC03,Diagnostic Test Kit (Rapid),9,162
+Ananthapuramu,AP-D03-PHC03,IV Fluids (Normal Saline/Ringer Lactate),4,184
+Ananthapuramu,AP-D03-AH01,Antibiotic - Azithromycin 500mg,56,1904
+Sri Sathya Sai,AP-D23-DH01,Oseltamivir 75mg Capsules,1,33
+Sri Sathya Sai,AP-D23-PHC03,Antimalarial ACT (Artemether-Lumefantrine),1,28
+Sri Sathya Sai,AP-D23-PHC01,Diagnostic Test Kit (Rapid),8,144
+Ananthapuramu,AP-D03-DH01,"Gloves (Examination, pair)",78,1482
+Sri Sathya Sai,AP-D23-AH01,Antibiotic - Azithromycin 500mg,42,1428
+Sri Sathya Sai,AP-D23-AH01,ORS Sachets,14,518
+Sri Sathya Sai,AP-D23-PHC02,ORS Sachets,22,814
+Sri Sathya Sai,AP-D23-PHC03,IV Fluids (Normal Saline/Ringer Lactate),2,92
+Ananthapuramu,AP-D03-PHC01,Paracetamol 500mg Tablets,19,152
+Sri Sathya Sai,AP-D23-CHC02,Oseltamivir 75mg Capsules,9,297
+Sri Sathya Sai,AP-D23-AH01,Zinc Tablets 20mg,4,176
+Sri Sathya Sai,AP-D23-CHC02,ORS Sachets,29,1073
+Sri Sathya Sai,AP-D23-PHC02,Antibiotic - Ceftriaxone 1g Injection,1,26
+Sri Sathya Sai,AP-D23-PHC03,Oseltamivir 75mg Capsules,2,66
+Sri Sathya Sai,AP-D23-AH01,Antibiotic - Ceftriaxone 1g Injection,4,104
+Ananthapuramu,AP-D03-DH01,Paracetamol 500mg Tablets,9,72
+Ananthapuramu,AP-D03-CHC02,Paracetamol 500mg Tablets,58,464
+Sri Sathya Sai,AP-D23-CHC02,"Gloves (Examination, pair)",28,532
+Ananthapuramu,AP-D03-AH01,Paracetamol 500mg Tablets,67,536
+Sri Sathya Sai,AP-D23-PHC01,IV Fluids (Normal Saline/Ringer Lactate),6,276
+Ananthapuramu,AP-D03-DH01,Zinc Tablets 20mg,31,1364
+Ananthapuramu,AP-D03-PHC02,Antibiotic - Azithromycin 500mg,9,306
+Ananthapuramu,AP-D03-AH01,Diagnostic Test Kit (Rapid),10,180
+Ananthapuramu,AP-D03-CHC01,Zinc Tablets 20mg,16,704
+Sri Sathya Sai,AP-D23-PHC01,Paracetamol 500mg Tablets,19,152
+Ananthapuramu,AP-D03-CHC01,N95 Masks,27,999
+Ananthapuramu,AP-D03-PHC01,Diagnostic Test Kit (Rapid),9,162
+Ananthapuramu,AP-D03-CHC01,Paracetamol 500mg Tablets,37,296
+Ananthapuramu,AP-D03-PHC03,Zinc Tablets 20mg,19,836
+Sri Sathya Sai,AP-D23-AH01,Paracetamol 500mg Tablets,58,464
+Sri Sathya Sai,AP-D23-CHC01,Paracetamol 500mg Tablets,100,800
+Ananthapuramu,AP-D03-CHC01,IV Fluids (Normal Saline/Ringer Lactate),2,92
+Sri Sathya Sai,AP-D23-PHC01,Antibiotic - Ceftriaxone 1g Injection,6,156
+Sri Sathya Sai,AP-D23-DH01,Paracetamol 500mg Tablets,243,1944
+Sri Sathya Sai,AP-D23-CHC01,"Gloves (Examination, pair)",16,304
+Ananthapuramu,AP-D03-PHC02,"Gloves (Examination, pair)",12,228
+Sri Sathya Sai,AP-D23-PHC02,Antibiotic - Azithromycin 500mg,23,782
+Sri Sathya Sai,AP-D23-CHC02,Diagnostic Test Kit (Rapid),16,288
+Ananthapuramu,AP-D03-PHC02,Paracetamol 500mg Tablets,24,192
+Ananthapuramu,AP-D03-CHC01,Antibiotic - Ceftriaxone 1g Injection,1,26
+Ananthapuramu,AP-D03-PHC01,"Gloves (Examination, pair)",11,209
+Sri Sathya Sai,AP-D23-PHC03,Paracetamol 500mg Tablets,50,400
+Sri Sathya Sai,AP-D23-DH01,Zinc Tablets 20mg,64,2816
+Sri Sathya Sai,AP-D23-PHC02,Paracetamol 500mg Tablets,67,536
+Sri Sathya Sai,AP-D23-DH01,Diagnostic Test Kit (Rapid),1,18
+Sri Sathya Sai,AP-D23-PHC02,Zinc Tablets 20mg,28,1232
+Sri Sathya Sai,AP-D23-PHC03,ORS Sachets,47,1739
+Sri Sathya Sai,AP-D23-CHC02,Antibiotic - Azithromycin 500mg,61,2074
+Sri Sathya Sai,AP-D23-PHC01,N95 Masks,7,259
+Ananthapuramu,AP-D03-PHC02,IV Fluids (Normal Saline/Ringer Lactate),3,138
